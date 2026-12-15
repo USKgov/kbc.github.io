@@ -5,15 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>KBC News | The Fate of the Bloody Emergence</title>
     <style>
-            font-weight: bold;
-            font-style: normal;
-            font-display: swap;
-        }
+            /* فونت تیترها */
+@font-face {
+  font-family: 'DarkFont';
+  src: url('fonts/DarkFont.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
+/* فونت متن‌ها */
+@font-face {
+  font-family: 'RoshanAL';
+  src: url('fonts/RoshanAL-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         body {
-            font-family: 'BBCNassim', 'Tahoma', 'Arial', sans-serif;
+  font-family: 'RoshanAL', Tahoma, sans-serif;
+  direction: rtl;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'DarkFont', 'RoshanAL', sans-serif;
+}
             background: #f4f4f4;
             color: #1e1e1e;
             line-height: 1.8;
